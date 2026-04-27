@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Gymnace</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('PICS/pexels-polina-kovaleva-6019844.jpg');
+      background-size: cover;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+      background-color: rgba(0, 0, 0, 0.8);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      transition: background 0.3s;
+    }
+    header div a {
+      color: #ffd700;
+      text-decoration: none;
+      font-size: 2.2rem;
+      font-weight: lighter;
+      font-family: 'Impact', sans-serif;
+      transition: color 0.3s ease, transform 0.3s ease;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    }
+    header div a:hover {
+      color: #ffae00;
+      transform: scale(1.2);
+    }
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1.1rem;
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    header nav a:hover {
+      color: #ffd700;
+      transform: scale(1.1);
+    }
+
+    .about-section {
+      padding: 60px 40px;
+      background: rgba(0, 0, 0, 0.7); 
+      color: white;
+      max-width: 1000px;
+      margin: 40px auto;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .about-section:hover {
+      transform: translateY(-5px);
+    }
+
+    .about-section h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #222;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .about-section p {
+      font-size: 18px;
+      line-height: 1.7;
+      text-align: justify;
+      margin-bottom: 20px;
+      padding: 10px;
+      border-left: 3px solid #ffd700;
+    }
+
+    .team {
+      margin-top: 40px;
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .member {
+      background: rgba(0, 0, 0, 0.8);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+      max-width: 220px;
+      text-align: center;
+      transition: all 0.3s;
+      color: white;
+      border: 1px solid #ffd700;
+    }
+
+    .member:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .member img {
+      width: 100px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      border: 3px solid #ffd700;
+      transition: border-color 0.3s;
+    }
+
+    .member img:hover {
+      border-color: #ffae00;
+    }
+
+    .member h4 {
+      margin: 10px 0 5px;
+      font-size: 20px;
+      color: #333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #111;
+      color: #eee;
+      margin-top: 60px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+    <header>
+        <div><a href="index.html">GYMANCE</a></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="login.html">Log Out</a>
+        </nav>
+    </header>
+
+    <div class="about-section">
+        <h2>About Us</h2>
+        <p>
+          At Gymnace, we believe in empowering individuals to live healthier and stronger lives. 
+          Founded with the vision to create a fitness community that supports every goal—whether 
+          you're a beginner or an athlete—our gym offers cutting-edge equipment, personalized training, 
+          and an environment where every member feels motivated and valued.
+        </p>
+
+        <p>
+          Our mission is to build confidence, promote wellness, and make fitness accessible to all. 
+          Through top-tier facilities, dedicated coaches, and engaging group sessions, we help you 
+          push your limits and achieve real results.
+        </p>
+
+        <p>
+          We understand that fitness is a journey, and we are here to support you every step of the way. 
+          Our team of experienced trainers and nutrition experts are dedicated to helping you reach your 
+          personal goals, whether it's losing weight, building muscle, or improving your overall health.
+        </p>
+
+        <p>
+          Join us at Gymnace, where your fitness journey begins, and together, we can achieve greatness!
+        </p>
+
+        <div class="team">
+          <div class="member">
+            <img src="PICS/GALLERY/sanju.png" alt="Sanjana Kati - Head Coach" style="outline: rgb(0, 0, 0); outline-offset: 1px;" />
+            <h4>Sanjana Kati</h4>
+            <p>Head Coach</p>
+          </div>
+          <div class="member">
+            <img src="PICS/GALLERY/shubhu.png" alt="Shubha A - Nutrition Expert" style="outline: rgb(0, 0, 0) ; outline-offset: 1px;" />
+            <h4>Shubha A</h4>
+            <p>Nutrition Expert</p>
+          </div>
+          <div class="member">
+            <img src="PICS/GALLERY/Ammu.png" alt="AmruthaLakshmi HK - Yoga Trainer" style="outline: rgb(0, 0, 0) ; outline-offset: 1px;" />
+            <h4>AmruthaLakshmi HK</h4>
+            <p>Yoga & Flexibility Trainer</p>
+          </div>
+        </div>
+    </div>
+
+    <footer>
+      &copy; 2025 Gymnace. All rights reserved.
+    </footer>
+</body>
+</html>
